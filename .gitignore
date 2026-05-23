@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+venv/
+.env
+*.db
+.DS_Store
+Thumbs.db
+.mimo-chat/
